@@ -1,3 +1,8 @@
+# Vidiot 1.02
+
+## Bug fixes
+* Fixed dshow devices not being listed on Windows
+
 # Vidiot 1.01
 
 ## Bug fixes
